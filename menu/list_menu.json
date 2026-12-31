@@ -1,0 +1,42 @@
+{
+  "tabs": [
+    {
+      "id": "custom",
+      "label": "Custom",
+      "items": [
+        {
+          "title": "All Skins",
+          "subtitle": "Browse heroes & inject skins",
+          "target": "heroes",
+          "url": "https://raw.githubusercontent.com/DemonicMinz/toji-config/main/heroes/main_hero.json",
+          "tag": "all"
+        },
+        {
+          "title": "New Update",
+          "subtitle": "Latest skin drops",
+          "target": "heroes",
+          "url": "https://raw.githubusercontent.com/DemonicMinz/toji-config/main/heroes/new.json",
+          "tag": "new"
+        }
+      ]
+    },
+    {
+      "id": "battle",
+      "label": "Effect",
+      "items": [
+        { "title": "Recall", "subtitle": "Recall effect skins", "target": "effect", "url": "https://raw.githubusercontent.com/DemonicMinz/toji-config/main/effects/recall.json", "tag": "recall" },
+        { "title": "Elimination", "subtitle": "Kill effect skins", "target": "effect", "url": "https://raw.githubusercontent.com/DemonicMinz/toji-config/main/effects/elimination.json", "tag": "elimination" },
+        { "title": "Spawn", "subtitle": "Spawn effect skins", "target": "effect", "url": "https://raw.githubusercontent.com/DemonicMinz/toji-config/main/effects/spawn.json", "tag": "spawn" },
+        { "title": "Emote", "subtitle": "Emote effects", "target": "effect", "url": "https://raw.githubusercontent.com/DemonicMinz/toji-config/main/effects/emote.json", "tag": "emote" },
+        { "title": "Trail", "subtitle": "Trail effects", "target": "effect", "url": "https://raw.githubusercontent.com/DemonicMinz/toji-config/main/effects/trail.json", "tag": "trail" }
+      ]
+    },
+    {
+      "id": "map",
+      "label": "Maps",
+      "items": [
+        { "title": "Classic Maps", "subtitle": "Custom map skins", "target": "map", "url": "https://raw.githubusercontent.com/DemonicMinz/toji-config/main/maps/classic.json", "tag": "classic" }
+      ]
+    }
+  ]
+}
