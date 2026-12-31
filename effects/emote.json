@@ -1,0 +1,11 @@
+{
+  "effects": [
+    {
+      "name": "Emote Demo",
+      "subtitle": "Emote effect sample",
+      "hero": "Eudora",
+      "image": "",
+      "url": "https://raw.githubusercontent.com/DemonicMinz/toji-config/main/zips/effects/emote_demo.zip"
+    }
+  ]
+}

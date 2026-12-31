@@ -1,0 +1,30 @@
+{
+  "effects": [
+    {
+      "name": "Recall Demo",
+      "subtitle": "Recall effect sample",
+      "hero": "Layla",
+      "image": "",
+      "url": "https://raw.githubusercontent.com/DemonicMinz/toji-config/main/zips/effects/recall_demo.zip"
+    },
+    {
+      "name": "Recall Serene Breeze",
+      "subtitle": "Pick a variant",
+      "hero": "Miya",
+      "image": "",
+      "url": "",
+      "skins": [
+        {
+          "name": "Serene Breeze",
+          "image": "",
+          "url": "https://raw.githubusercontent.com/DemonicMinz/toji-config/main/zips/effects/recall_demo.zip"
+        },
+        {
+          "name": "Serene Breeze Gold",
+          "image": "",
+          "url": "https://raw.githubusercontent.com/DemonicMinz/toji-config/main/zips/effects/recall_demo.zip"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "maps": [
+    {
+      "name": "Classic Map Demo",
+      "subtitle": "Custom map sample",
+      "image": "",
+      "url": "https://raw.githubusercontent.com/DemonicMinz/toji-config/main/zips/maps/classic_demo.zip"
+    }
+  ]
+}

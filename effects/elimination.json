@@ -1,0 +1,11 @@
+{
+  "effects": [
+    {
+      "name": "Elimination Demo",
+      "subtitle": "Kill effect sample",
+      "hero": "Lancelot",
+      "image": "",
+      "url": "https://raw.githubusercontent.com/DemonicMinz/toji-config/main/zips/effects/elimination_demo.zip"
+    }
+  ]
+}

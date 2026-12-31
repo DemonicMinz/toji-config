@@ -1,0 +1,11 @@
+{
+  "effects": [
+    {
+      "name": "Trail Demo",
+      "subtitle": "Trail effect sample",
+      "hero": "Tigreal",
+      "image": "",
+      "url": "https://raw.githubusercontent.com/DemonicMinz/toji-config/main/zips/effects/trail_demo.zip"
+    }
+  ]
+}

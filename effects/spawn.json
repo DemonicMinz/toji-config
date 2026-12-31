@@ -1,0 +1,11 @@
+{
+  "effects": [
+    {
+      "name": "Spawn Demo",
+      "subtitle": "Spawn effect sample",
+      "hero": "Gusion",
+      "image": "",
+      "url": "https://raw.githubusercontent.com/DemonicMinz/toji-config/main/zips/effects/spawn_demo.zip"
+    }
+  ]
+}
