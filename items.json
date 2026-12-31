@@ -1,0 +1,157 @@
+{
+  "types": [
+    {
+      "id": "attack",
+      "label": "Attack",
+      "items": [
+        {
+          "name": "Blade of Despair",
+          "type": "Attack",
+          "price": "3010",
+          "description": "A heavy physical attack item that rewards finishing off weakened enemies.",
+          "stats": {
+            "Physical Attack": "+160",
+            "Attack Speed": "+5%"
+          },
+          "passive": "Despair: Deals 25% more damage to enemies with less than 50% HP.",
+          "tags": ["physical", "burst", "finisher"]
+        },
+        {
+          "name": "Haas's Claws",
+          "type": "Attack",
+          "price": "2050",
+          "description": "A sustained-damage attack item that boosts attack speed and lifesteal.",
+          "stats": {
+            "Physical Attack": "+70",
+            "Attack Speed": "+25%",
+            "Lifesteal": "+15%"
+          },
+          "passive": "None",
+          "tags": ["physical", "attack speed", "lifesteal"]
+        }
+      ]
+    },
+    {
+      "id": "magic",
+      "label": "Magic",
+      "items": [
+        {
+          "name": "Holy Crystal",
+          "type": "Magic",
+          "price": "2810",
+          "description": "A late-game magic item that greatly amplifies spell damage.",
+          "stats": {
+            "Magic Power": "+90"
+          },
+          "passive": "Mystery: Increases total Magic Power by 25%.",
+          "tags": ["magic", "burst", "late game"]
+        },
+        {
+          "name": "Enchanted Talisman",
+          "type": "Magic",
+          "price": "1870",
+          "description": "A mana and cooldown item for mages who cast frequently.",
+          "stats": {
+            "Magic Power": "+60",
+            "HP": "+300",
+            "Cooldown Reduction": "+10%"
+          },
+          "passive": "Mana Spring: Restores 10% of Max Mana every 5 seconds.",
+          "tags": ["magic", "mana", "cooldown"]
+        }
+      ]
+    },
+    {
+      "id": "defense",
+      "label": "Defense",
+      "items": [
+        {
+          "name": "Antique Cuirass",
+          "type": "Defense",
+          "price": "2170",
+          "description": "A physical defense item that also reduces enemy damage output.",
+          "stats": {
+            "Physical Defense": "+70",
+            "HP": "+700",
+            "HP Regen": "+30"
+          },
+          "passive": "Deter: Reduces the enemy's Physical Attack by 6% for 2 seconds after they deal damage.",
+          "tags": ["defense", "physical defense", "tank"]
+        },
+        {
+          "name": "Athena's Shield",
+          "type": "Defense",
+          "price": "2150",
+          "description": "A magic defense item that shields you from burst magic damage.",
+          "stats": {
+            "Magic Defense": "+54",
+            "HP": "+900",
+            "HP Regen": "+30"
+          },
+          "passive": "Shield: Reduces burst magic damage taken by 25% for 3 seconds.",
+          "tags": ["defense", "magic defense", "tank"]
+        }
+      ]
+    },
+    {
+      "id": "movement",
+      "label": "Movement",
+      "items": [
+        {
+          "name": "Swift Boots",
+          "type": "Movement",
+          "price": "710",
+          "description": "Basic movement boots that improve attack speed and roaming speed.",
+          "stats": {
+            "Movement Speed": "+40",
+            "Attack Speed": "+15%"
+          },
+          "passive": "None",
+          "tags": ["boots", "movement", "attack speed"]
+        },
+        {
+          "name": "Arcane Boots",
+          "type": "Movement",
+          "price": "710",
+          "description": "Boots for magic users that add magic penetration.",
+          "stats": {
+            "Movement Speed": "+40",
+            "Magic Penetration": "+10"
+          },
+          "passive": "None",
+          "tags": ["boots", "movement", "magic"]
+        }
+      ]
+    },
+    {
+      "id": "roam",
+      "label": "Roam",
+      "items": [
+        {
+          "name": "Conceal",
+          "type": "Roam",
+          "price": "1200",
+          "description": "A roaming blessing that hides nearby allies and speeds them up.",
+          "stats": {
+            "HP": "+500",
+            "Movement Speed": "+5%"
+          },
+          "passive": "Conceal: Grants nearby allies bonus movement speed and stealth for a short time.",
+          "tags": ["roam", "support", "stealth"]
+        },
+        {
+          "name": "Aegis",
+          "type": "Roam",
+          "price": "1200",
+          "description": "A roaming blessing that shields allies in a wide area.",
+          "stats": {
+            "HP": "+500",
+            "Cooldown Reduction": "+5%"
+          },
+          "passive": "Aegis: Grants nearby allies and self a shield.",
+          "tags": ["roam", "support", "shield"]
+        }
+      ]
+    }
+  ]
+}
