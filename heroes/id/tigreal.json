@@ -1,0 +1,45 @@
+{
+  "id": "tigreal",
+  "name": "Tigreal",
+  "role": "Tank",
+  "specialty": "Crowd Control / Initiate",
+  "lane": "Roam",
+  "image": "",
+  "stats": {
+    "durability": 9,
+    "offense": 4,
+    "control": 9,
+    "difficulty": 5
+  },
+  "skills": [
+    {
+      "name": "Attack Wave",
+      "desc": "Slashes in a cone, dealing physical damage."
+    },
+    {
+      "name": "Sacred Hammer",
+      "desc": "Slams the ground, pulling and stunning nearby enemies."
+    },
+    {
+      "name": "Impassable",
+      "desc": "Creates a wall that blocks enemy movement."
+    }
+  ],
+  "skins": [
+    {
+      "name": "Default",
+      "image": "",
+      "url": ""
+    },
+    {
+      "name": "Dark Knight",
+      "image": "",
+      "url": ""
+    },
+    {
+      "name": "Lightborn - Defender",
+      "image": "",
+      "url": ""
+    }
+  ]
+}

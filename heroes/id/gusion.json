@@ -1,0 +1,45 @@
+{
+  "id": "gusion",
+  "name": "Gusion",
+  "role": "Assassin",
+  "specialty": "Burst / Magic",
+  "lane": "Jungle",
+  "image": "",
+  "stats": {
+    "durability": 5,
+    "offense": 9,
+    "control": 5,
+    "difficulty": 8
+  },
+  "skills": [
+    {
+      "name": "Sword Spike",
+      "desc": "Throws daggers in a line, each dealing magic damage."
+    },
+    {
+      "name": "Shadowblade Slaughter",
+      "desc": "Recalls his daggers, damaging enemies hit."
+    },
+    {
+      "name": "Incandescence",
+      "desc": "Blinks to a target location, dealing magic damage."
+    }
+  ],
+  "skins": [
+    {
+      "name": "Default",
+      "image": "",
+      "url": ""
+    },
+    {
+      "name": "Cyber Ops",
+      "image": "",
+      "url": ""
+    },
+    {
+      "name": "Emperor Scorpion",
+      "image": "",
+      "url": ""
+    }
+  ]
+}

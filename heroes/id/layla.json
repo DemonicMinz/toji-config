@@ -1,0 +1,45 @@
+{
+  "id": "layla",
+  "name": "Layla",
+  "role": "Marksman",
+  "specialty": "Burst / Reap",
+  "lane": "Gold",
+  "image": "",
+  "stats": {
+    "durability": 3,
+    "offense": 8,
+    "control": 5,
+    "difficulty": 2
+  },
+  "skills": [
+    {
+      "name": "Malefic Bomb",
+      "desc": "Fires a long-range energy bolt that damages the first target hit."
+    },
+    {
+      "name": "Void Bullet",
+      "desc": "Deals magic damage in a line and slows enemies."
+    },
+    {
+      "name": "Destruction Rush",
+      "desc": "Fires a long-range blast that damages all enemies in its path."
+    }
+  ],
+  "skins": [
+    {
+      "name": "Default",
+      "image": "",
+      "url": ""
+    },
+    {
+      "name": "Malefic Gunner",
+      "image": "",
+      "url": ""
+    },
+    {
+      "name": "Bunny Babe",
+      "image": "",
+      "url": ""
+    }
+  ]
+}

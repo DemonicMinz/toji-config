@@ -1,0 +1,45 @@
+{
+  "id": "eudora",
+  "name": "Eudora",
+  "role": "Mage",
+  "specialty": "Burst / Control",
+  "lane": "Mid",
+  "image": "",
+  "stats": {
+    "durability": 4,
+    "offense": 9,
+    "control": 6,
+    "difficulty": 3
+  },
+  "skills": [
+    {
+      "name": "Forked Lightning",
+      "desc": "Deals magic damage in a cone in front of her."
+    },
+    {
+      "name": "Ball Lightning",
+      "desc": "Stuns the target and deals magic damage."
+    },
+    {
+      "name": "Thunder's Wrath",
+      "desc": "Calls down lightning on nearby enemies."
+    }
+  ],
+  "skins": [
+    {
+      "name": "Default",
+      "image": "",
+      "url": ""
+    },
+    {
+      "name": "Violet Vixen",
+      "image": "",
+      "url": ""
+    },
+    {
+      "name": "Zodiac - Pisces",
+      "image": "",
+      "url": ""
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": "lancelot",
+  "name": "Lancelot",
+  "role": "Assassin",
+  "specialty": "Burst / Charge",
+  "lane": "Jungle",
+  "image": "",
+  "stats": {
+    "durability": 6,
+    "offense": 9,
+    "control": 4,
+    "difficulty": 6
+  },
+  "skills": [
+    {
+      "name": "Puncture",
+      "desc": "Dashes forward, dealing physical damage to enemies in his path."
+    },
+    {
+      "name": "Quadrant",
+      "desc": "Deals physical damage in a square area and gains a shield."
+    },
+    {
+      "name": "Phantom Execution",
+      "desc": "Unleashes a flurry of slashes on the target area."
+    }
+  ],
+  "skins": [
+    {
+      "name": "Default",
+      "image": "",
+      "url": ""
+    },
+    {
+      "name": "Swordmaster",
+      "image": "",
+      "url": ""
+    },
+    {
+      "name": "Royal Matador",
+      "image": "",
+      "url": ""
+    }
+  ]
+}

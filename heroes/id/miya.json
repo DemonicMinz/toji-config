@@ -1,0 +1,45 @@
+{
+  "id": "miya",
+  "name": "Miya",
+  "role": "Marksman",
+  "specialty": "Burst / Reap",
+  "lane": "Gold",
+  "image": "",
+  "stats": {
+    "durability": 3,
+    "offense": 8,
+    "control": 4,
+    "difficulty": 2
+  },
+  "skills": [
+    {
+      "name": "Moonlight Arrow",
+      "desc": "Fires a moon arrow that bounces between enemies."
+    },
+    {
+      "name": "Hidden Light",
+      "desc": "Attacks multiple enemies at once for a short time."
+    },
+    {
+      "name": "Fusion of Light",
+      "desc": "Increases attack speed and grants crowd control immunity."
+    }
+  ],
+  "skins": [
+    {
+      "name": "Default",
+      "image": "",
+      "url": ""
+    },
+    {
+      "name": "Modena Butterfly",
+      "image": "",
+      "url": ""
+    },
+    {
+      "name": "Suzuhime",
+      "image": "",
+      "url": ""
+    }
+  ]
+}

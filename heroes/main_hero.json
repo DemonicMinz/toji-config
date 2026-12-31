@@ -1,0 +1,52 @@
+{
+  "heroes": [
+    {
+      "id": "lancelot",
+      "name": "Lancelot",
+      "role": "Assassin",
+      "specialty": "Burst / Charge",
+      "lane": "Jungle",
+      "image": ""
+    },
+    {
+      "id": "gusion",
+      "name": "Gusion",
+      "role": "Assassin",
+      "specialty": "Burst / Magic",
+      "lane": "Jungle",
+      "image": ""
+    },
+    {
+      "id": "layla",
+      "name": "Layla",
+      "role": "Marksman",
+      "specialty": "Burst / Reap",
+      "lane": "Gold",
+      "image": ""
+    },
+    {
+      "id": "miya",
+      "name": "Miya",
+      "role": "Marksman",
+      "specialty": "Burst / Reap",
+      "lane": "Gold",
+      "image": ""
+    },
+    {
+      "id": "tigreal",
+      "name": "Tigreal",
+      "role": "Tank",
+      "specialty": "Crowd Control / Initiate",
+      "lane": "Roam",
+      "image": ""
+    },
+    {
+      "id": "eudora",
+      "name": "Eudora",
+      "role": "Mage",
+      "specialty": "Burst / Control",
+      "lane": "Mid",
+      "image": ""
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "heroes": [
+    {
+      "id": "lancelot",
+      "name": "Lancelot",
+      "role": "Assassin",
+      "specialty": "Burst / Charge",
+      "lane": "Jungle",
+      "image": ""
+    },
+    {
+      "id": "gusion",
+      "name": "Gusion",
+      "role": "Assassin",
+      "specialty": "Burst / Magic",
+      "lane": "Jungle",
+      "image": ""
+    }
+  ]
+}
